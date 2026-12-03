@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Removing Old Paint from Scale Model Kits",
-      "text": "To remove old paint from scale model kits without damaging the kit, use a chemical stripper like 'Gojo G6' or 'Krud Kutter'. Apply liberally, cover with plastic wrap, and let sit for 15-30 minutes. Scrub with a soft brush, then rinse with water and dry. For stubborn paint, use a razor blade or hobby knife, scraping gently along panel lines."
+      "title": "Selecting the Right Paint Type for Different Surfaces",
+      "text": "Acrylic paints like Vallejo Model Air offer superior adhesion and ease of use, suitable for most plastic surfaces. For metallic finishes, use Vallejo Metal Color, designed for clear coats and decals. Enamels like Tamiya Acrylic Enamel are ideal for panel line highlights due to their fine pigments. Lacquers like Tamiya Spray Lacquer offer exceptional gloss but require a well-ventilated area and careful handling. Always thin paints with recommended thinners like Vallejo Airbrush Thinner for optimal performance."
     },
     {
-      "title": "Fixing Broken Photo-Etch Parts with CA Glue",
-      "text": "Broken photo-etch parts can be repaired using CA (Cyanoacrylate) glue like 'Loctite Super Glue'. Apply a tiny drop onto the joint, using tweezers to hold parts together. Press gently for 30 seconds, then let dry for 15 minutes. For a stronger bond, use 'Zap-A-Gap' CA accelerator. Once dry, sand excess glue with fine grit sandpaper or use a hobby knife."
+      "title": "Choosing the Right Sandpaper Grits for Different Stages",
+      "text": "Start with 240-grit sandpaper for initial sanding of filler and putty, smoothing out any imperfections. Next, use 400-grit for smoothing after filling gaps or sanding seams, ensuring a smooth surface for painting. Finally, 600-grit sandpaper is ideal for removing scratches and swirl marks after painting, preparing the model for final coats and weathering."
     },
     {
-      "title": "Recovering a Clogged Airbrush with Vallejo Airbrush Thinner",
-      "text": "When your airbrush clogs, start by reversing the airflow to blow out excess paint. If still clogged, disassemble and soak the nozzle and needle in 'Vallejo Airbrush Thinner' for 15 minutes. Use a soft brush to scrub gently, then reassemble and test. For tough clogs, use a needle-cleaning kit like 'Iwata's Airbrush Maintenance Kit'."
+      "title": "Filling Gaps: Vallejo Plastic Putty vs Tamiya Putty",
+      "text": "Vallejo Plastic Putty is suitable for filling large gaps and scratches in plastic models due to its high\u586b\u5145\u6027\u80fd\u3002However, it's more difficult to sand than Tamiya Putty. For smaller gaps and seams, Tamiya Putty offers easier handling and sanding. Mix Vallejo Plastic Putty with Vallejo Retarder Medium to extend working time if necessary. Allow both putties to dry completely before sanding with 240-grit sandpaper."
     },
     {
-      "title": "Fixing Warped Plastic Parts with Hot Water",
-      "text": "To fix warped plastic parts, boil water and remove it from heat. Immerse the warped part for 30 seconds, then place it on a flat surface and gently reshape. Let cool and dry. For stubborn warping, try 'Mr. Hobby's Liquid Polycaps' to weigh down the part during reshaping. Once cooled, sand any rough edges."
+      "title": "Photo-Etch vs Resin Detail Parts: Choose Wisely",
+      "text": "Photo-etch parts from Eduard, ICM, or Arma Hobby offer fine details and excellent fit but require careful bending and handling. Resin parts like those from Clear Prop Models provide intricate details but may require additional cleanup and can be more brittle. Choose photo-etch for improved surface adhesion and ease of bending with specialized tools. Opt for resin when needing complex shapes or extremely thin details."
     },
     {
-      "title": "Avoiding Frost from Rattle Cans with Heat",
-      "text": "Rattle can paint can frost up when the temperature drops. To avoid this, warm the can in hot water (not boiling) for 5-10 minutes before shaking and spraying. Alternatively, use an 'Arma Hobby Preheater' to warm the can to 90\u00b0F (32\u00b0C) before use. Always test spray first on a scrap piece."
+      "title": "Decal Setting Solutions: Micro Set/Sol vs Mr. Mark Softer",
+      "text": "Micro Set/Sol is a classic choice for setting decals, using Micro Set to soften the decal's backing and Micro Sol to slide decals into position. However, it may cause slight discoloration over time. Mr. Mark Softer offers a safer, non-drying alternative that won't cause discoloration but requires a shorter working time. For best results, use Mr. Mark Softer with Micro Set for initial decal positioning, then apply Mr. Mark Softer to slide decals into place."
     }
   ]
 }
