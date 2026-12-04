@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Selecting the Right Paint Type for Different Surfaces",
-      "text": "Acrylic paints like Vallejo Model Air offer superior adhesion and ease of use, suitable for most plastic surfaces. For metallic finishes, use Vallejo Metal Color, designed for clear coats and decals. Enamels like Tamiya Acrylic Enamel are ideal for panel line highlights due to their fine pigments. Lacquers like Tamiya Spray Lacquer offer exceptional gloss but require a well-ventilated area and careful handling. Always thin paints with recommended thinners like Vallejo Airbrush Thinner for optimal performance."
+      "title": "Panel Line Scribing with RB Productions Tools",
+      "text": "For crisp panel lines, use RB Productions' Micromark Scriber. Hold it like a pencil and lightly trace along the panel lines. For deeper scribing, use their Micromark Deep Scriber. Always scribe with the tool at a consistent angle, around 45 degrees, to ensure even depth. After scribing, clean the part with a brush dipped in soapy water to remove debris."
     },
     {
-      "title": "Choosing the Right Sandpaper Grits for Different Stages",
-      "text": "Start with 240-grit sandpaper for initial sanding of filler and putty, smoothing out any imperfections. Next, use 400-grit for smoothing after filling gaps or sanding seams, ensuring a smooth surface for painting. Finally, 600-grit sandpaper is ideal for removing scratches and swirl marks after painting, preparing the model for final coats and weathering."
+      "title": "Masking with Tamiya Tape vs Kabuki Tape",
+      "text": "Both Tamiya masking tape and Kabuki tape have their uses. Tamiya tape is better for sharp edges and fine details due to its thinner profile. Apply it using a cutters' handle for better control. Kabuki tape is great for large areas and curves. It's thicker, so it won't sag but may leave a thicker line. Always test tape on scrap material first."
     },
     {
-      "title": "Filling Gaps: Vallejo Plastic Putty vs Tamiya Putty",
-      "text": "Vallejo Plastic Putty is suitable for filling large gaps and scratches in plastic models due to its high\u586b\u5145\u6027\u80fd\u3002However, it's more difficult to sand than Tamiya Putty. For smaller gaps and seams, Tamiya Putty offers easier handling and sanding. Mix Vallejo Plastic Putty with Vallejo Retarder Medium to extend working time if necessary. Allow both putties to dry completely before sanding with 240-grit sandpaper."
+      "title": "Airbrush Needle Cleaning with Iwata's Cleaning Kit",
+      "text": "Regular cleaning maintains your Iwata airbrush's performance. After each color change, use Iwata's Airbrush Cleaning Kit. Start with the large brush to remove excess paint from the needle, then use the small brush to clean the needle's tip. Rinse the needle under running water, pat dry, and apply a drop of cleaning solution before reassembling. Clean the brushes with soap and water."
     },
     {
-      "title": "Photo-Etch vs Resin Detail Parts: Choose Wisely",
-      "text": "Photo-etch parts from Eduard, ICM, or Arma Hobby offer fine details and excellent fit but require careful bending and handling. Resin parts like those from Clear Prop Models provide intricate details but may require additional cleanup and can be more brittle. Choose photo-etch for improved surface adhesion and ease of bending with specialized tools. Opt for resin when needing complex shapes or extremely thin details."
+      "title": "Photo-Etch Bending with Eduard Jigs",
+      "text": "Eduard's photo-etch bending jigs help create perfect, consistent bends. To use, hold the jig with the bend angle facing up. Place the photo-etch part on the jig, positioning it so the bend will occur at the angle. Using tweezers or pliers, bend the part along the jig's edge. Once bent, use a sharp, thin edge to carefully remove the part from the jig."
     },
     {
-      "title": "Decal Setting Solutions: Micro Set/Sol vs Mr. Mark Softer",
-      "text": "Micro Set/Sol is a classic choice for setting decals, using Micro Set to soften the decal's backing and Micro Sol to slide decals into position. However, it may cause slight discoloration over time. Mr. Mark Softer offers a safer, non-drying alternative that won't cause discoloration but requires a shorter working time. For best results, use Mr. Mark Softer with Micro Set for initial decal positioning, then apply Mr. Mark Softer to slide decals into place."
+      "title": "Sanding Stick Progression with ICM and Tamiya",
+      "text": "ICM's sanding sticks are great for removing nub marks and excess plastic. Start with a coarse grit to remove heavy marks, then progress to medium and fine grits for smoothing. For stubborn marks, use Tamiya's Extra Fine Sanding Stick before moving to finer grits. Always sand in one direction and avoid applying too much pressure."
     }
   ]
 }
