@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Panel Line Scribing with RB Productions Tools",
-      "text": "For crisp panel lines, use RB Productions' Micromark Scriber. Hold it like a pencil and lightly trace along the panel lines. For deeper scribing, use their Micromark Deep Scriber. Always scribe with the tool at a consistent angle, around 45 degrees, to ensure even depth. After scribing, clean the part with a brush dipped in soapy water to remove debris."
+      "title": "Thinning Vallejo Model Air vs Model Color for Airbrushing",
+      "text": "Vallejo Model Air is thinner than Model Color, so you can mix it 1:1 with Vallejo Airbrush Thinner. For Model Color, mix at a 1:2 ratio for a good airbrushing consistency. Add 2-3 drops of Vallejo Flow Improver per 10 drops of thinned paint for both. Spray at 1.0-1.5 bar pressure. Test paint consistency on a plastic spoon before airbrushing."
     },
     {
-      "title": "Masking with Tamiya Tape vs Kabuki Tape",
-      "text": "Both Tamiya masking tape and Kabuki tape have their uses. Tamiya tape is better for sharp edges and fine details due to its thinner profile. Apply it using a cutters' handle for better control. Kabuki tape is great for large areas and curves. It's thicker, so it won't sag but may leave a thicker line. Always test tape on scrap material first."
+      "title": "Base Coat Technique with Vallejo Model Air",
+      "text": "Shake Vallejo Model Air thoroughly before use. Apply a light coat using a large, round airbrush nozzle (0.5mm). Start from the top of your model and work your way down, maintaining a consistent distance. Allow 24 hours drying time before applying decals."
     },
     {
-      "title": "Airbrush Needle Cleaning with Iwata's Cleaning Kit",
-      "text": "Regular cleaning maintains your Iwata airbrush's performance. After each color change, use Iwata's Airbrush Cleaning Kit. Start with the large brush to remove excess paint from the needle, then use the small brush to clean the needle's tip. Rinse the needle under running water, pat dry, and apply a drop of cleaning solution before reassembling. Clean the brushes with soap and water."
+      "title": "Camouflage Masking with Mr. Hobby Tape",
+      "text": "Use Mr. Hobby tape to mask off areas for camouflage patterns. Apply tape along panel lines and edges, pressing firmly to ensure a good seal. Apply base coats as usual. After drying, carefully remove tape to reveal sharp edges. Touch up any paint overspray with a fine brush."
     },
     {
-      "title": "Photo-Etch Bending with Eduard Jigs",
-      "text": "Eduard's photo-etch bending jigs help create perfect, consistent bends. To use, hold the jig with the bend angle facing up. Place the photo-etch part on the jig, positioning it so the bend will occur at the angle. Using tweezers or pliers, bend the part along the jig's edge. Once bent, use a sharp, thin edge to carefully remove the part from the jig."
+      "title": "Applying Washes \u2014 AK Interactive vs AMMO by Mig Jimenez",
+      "text": "For AK Interactive washes, dilute with AK Interactive Wash Medium at a 1:1 ratio. For AMMO by Mig Jimenez washes, use AMMO Thinner at a 3:1 ratio. Apply washes liberally with a soft brush, working towards edges. Allow to sit for 5-10 minutes before removing excess with a clean, damp brush."
     },
     {
-      "title": "Sanding Stick Progression with ICM and Tamiya",
-      "text": "ICM's sanding sticks are great for removing nub marks and excess plastic. Start with a coarse grit to remove heavy marks, then progress to medium and fine grits for smoothing. For stubborn marks, use Tamiya's Extra Fine Sanding Stick before moving to finer grits. Always sand in one direction and avoid applying too much pressure."
+      "title": "Chipping with Sponge Technique \u2014 Eduard vs Scale75",
+      "text": "For Eduard ENIGMA Chipping Paste, apply paste liberally, let it dry, then scratch off with a needle tool. For Scale75 Chipping Colors, sponge off paint using a damp, fine-pored sponge. Both methods require practice for consistency. Seal chipped areas with a light coat of Vallejo Model Color."
     }
   ]
 }
