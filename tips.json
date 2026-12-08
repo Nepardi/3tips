@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Removing Old Paint from Kits",
-      "text": "To remove old paint from plastic kit parts without damaging them, use Tamiya Extra Thin Cement to soften the paint. Apply cement generously, let it soak for 30 seconds, then gently scrape off the softened paint with a toothpick or dental pick. For multiple colors or heavy paint, repeat the process. After removing paint, clean parts with soap and water, then acetone to ensure no residue remains."
+      "title": "Selecting the Right Paint Type for Different Surfaces",
+      "text": "For most applications, Vallejo Acrylics are versatile and easy to use. However, for panel lines and small details, consider enamel paints like AMMO by Mig Jimenez. Enamels flow better into recesses and dry to a harder, more durable finish. For lacquers, use Tamiya Lacquer Spray for clear coats, but note they require a well-ventilated area and proper drying time."
     },
     {
-      "title": "Fixing Broken Photo-Etch Parts",
-      "text": "To repair broken photo-etched parts, align the broken edges and use tweezers to apply a small amount of CA glue (like Mr. Hobby Super Clear glue) along the join. Let it set for 15 seconds, then press the parts together firmly for 30 seconds. Use a hobby knife to trim any excess glue. For added strength, apply a thin layer of Vallejo Airbrush Thinner mixed with a touch of Vallejo Acrylic Paint to match the part's color."
+      "title": "Choosing the Right Sandpaper Grits for Each Stage",
+      "text": "For initial sanding of seams and imperfections, use 120-180 grit sandpaper. After filing gaps with putty, switch to 320-400 grit for smoothing. For final sanding before painting, use 600-800 grit to remove the last traces of putty and achieve a smooth surface. Always wet sand with water or model soap to prevent clogging."
     },
     {
-      "title": "Recovering Clogged Airbrushes",
-      "text": "To unclog a clogged airbrush, first disassemble it according to the manufacturer's instructions (e.g., Iwata). Soak the nozzle, needle, and cap in acetone for 15 minutes to dissolve paint residue. Scrub gently with a toothbrush, then reassemble the airbrush. If still clogged, use an airbrush cleaning kit like Badger's AIRflow or Iwata's No-Mess Airbrush Cleaner, following the kit's instructions."
+      "title": "Filling Gaps: Vallejo Plastic Putty vs Tamiya Putty",
+      "text": "Vallejo Plastic Putty is ideal for larger gaps and seams due to its consistency and ability to fill deep recesses. Apply with a palette knife, let dry, then sand flush with the surface. Tamiya Putty is more suited to small gaps and scratches. It dries quickly, making it easy to work with but less forgiving for larger gaps. Choose based on the size and nature of the gaps in your model."
     },
     {
-      "title": "Repairing Warped Parts",
-      "text": "To repair warped plastic parts, gently bend the part back into shape using tweezers or pliers. Apply gentle heat with a heat gun on low setting, moving it back and forth about 2 inches away from the part. Once warmed, gently bend the part back into shape and hold it in place until cool. For larger warps, use a clamping jig from Arma Hobby or make your own using plastic rods and clamps."
+      "title": "Photo-Etch vs Resin Detail Parts: When to Choose",
+      "text": "Photo-etch (PE) parts are thin, detailed, and great for replacing kit detail. They're ideal for replacing sidewalls, ladders, and other flat, thin details. Eduard offers high-quality PE sets. Resin parts are thicker, more robust, and better suited for replacing or adding large, complex structures like engine blocks, cockpits, or landing gear. ICM and Arma Hobby offer resin upgrade sets."
     },
     {
-      "title": "Fixing Paint Reactions/Bubbling",
-      "text": "Paint reactions or bubbling can occur due to improper mixing, contamination, or humidity. To fix, first scrape off any bubbled paint with a hobby knife. If the reaction is due to humidity, allow the part to dry completely in a controlled environment. If the issue persists, strip the paint using Mr. Hobby Super Thinner or Vallejo Airbrush Thinner, then repaint using thinned paint and proper ventilation. To prevent reactions, ensure paints are thoroughly mixed, use fresh materials, and maintain a consistent working environment."
+      "title": "Decal Setting Solutions: Micro Set/Sol vs Mr. Mark Softer",
+      "text": "Micro Set/Sol is a classic duo for decal application. Micro Set loosens decal adhesive, while Micro Sol evaporates, allowing decals to sink into panel lines. They're suitable for most decals but may require multiple applications. Mr. Mark Softer is a one-step solution that works well with modern, self-adhesive decals. It's less messy and requires less drying time but may not perform as well on older, thicker decals."
     }
   ]
 }
