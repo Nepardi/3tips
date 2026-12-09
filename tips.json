@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Selecting the Right Paint Type for Different Surfaces",
-      "text": "For most applications, Vallejo Acrylics are versatile and easy to use. However, for panel lines and small details, consider enamel paints like AMMO by Mig Jimenez. Enamels flow better into recesses and dry to a harder, more durable finish. For lacquers, use Tamiya Lacquer Spray for clear coats, but note they require a well-ventilated area and proper drying time."
+      "title": "Scribing Panel Lines with RB Productions Tools",
+      "text": "To achieve crisp panel lines, use RB Productions' scribing tools. Choose the appropriate wheel size based on your model's scale: 0.3mm for 1/72, 0.5mm for 1/48, and 0.8mm for 1/32. Apply gentle pressure while scribing along the panel lines. For deeper lines, lightly sand the area first with 400-600 grit sandpaper, then scribe and finish with 2000 grit sandpaper."
     },
     {
-      "title": "Choosing the Right Sandpaper Grits for Each Stage",
-      "text": "For initial sanding of seams and imperfections, use 120-180 grit sandpaper. After filing gaps with putty, switch to 320-400 grit for smoothing. For final sanding before painting, use 600-800 grit to remove the last traces of putty and achieve a smooth surface. Always wet sand with water or model soap to prevent clogging."
+      "title": "Airbrush Needle Cleaning with Iwata Brush Cleaner",
+      "text": "Regular cleaning of your Iwata airbrush needles extends their lifespan and maintains performance. After each painting session, dissolve a tablet of Iwata Brush Cleaner in warm water. Soak the needle for 15-20 minutes, then scrub gently with an old toothbrush. Rinse thoroughly with warm water and allow it to dry before reassembling your airbrush."
     },
     {
-      "title": "Filling Gaps: Vallejo Plastic Putty vs Tamiya Putty",
-      "text": "Vallejo Plastic Putty is ideal for larger gaps and seams due to its consistency and ability to fill deep recesses. Apply with a palette knife, let dry, then sand flush with the surface. Tamiya Putty is more suited to small gaps and scratches. It dries quickly, making it easy to work with but less forgiving for larger gaps. Choose based on the size and nature of the gaps in your model."
+      "title": "Masking with Tamiya and Kabuki Tapes",
+      "text": "For intricate masking, use Tamiya tape for its strong adhesion and sharp edge retention. For larger areas, Kabuki tape is easier to handle due to its wider width. Apply Tamiya tape with a steady hand and burnish edges with a bone folder for a sharp crease. Kabuki tape is great for masking off large sections of a model before applying paint."
     },
     {
-      "title": "Photo-Etch vs Resin Detail Parts: When to Choose",
-      "text": "Photo-etch (PE) parts are thin, detailed, and great for replacing kit detail. They're ideal for replacing sidewalls, ladders, and other flat, thin details. Eduard offers high-quality PE sets. Resin parts are thicker, more robust, and better suited for replacing or adding large, complex structures like engine blocks, cockpits, or landing gear. ICM and Arma Hobby offer resin upgrade sets."
+      "title": "Photo-Etch Bending with Eduard Bending Jigs",
+      "text": "Eduard's photo-etch bending jigs help achieve consistent, accurate bends. Apply gentle pressure with needle-nose pliers while positioning the photo-etch part in the jig. For angles other than those provided, use a sharp X-Acto knife to carefully scratch the desired angle onto the jig before bending."
     },
     {
-      "title": "Decal Setting Solutions: Micro Set/Sol vs Mr. Mark Softer",
-      "text": "Micro Set/Sol is a classic duo for decal application. Micro Set loosens decal adhesive, while Micro Sol evaporates, allowing decals to sink into panel lines. They're suitable for most decals but may require multiple applications. Mr. Mark Softer is a one-step solution that works well with modern, self-adhesive decals. It's less messy and requires less drying time but may not perform as well on older, thicker decals."
+      "title": "Scratch-Building with Evergreen Styrene Sheet",
+      "text": "Evergreen styrene sheet is perfect for scratch-building parts. Score and snap lines using a X-Acto blade and a ruler. For curved parts, use a needle-nose plier to slowly bend the styrene along the scored line. For sharper curves, use a dental pick to carefully shave away excess material before bending. Glue with CA glue and clamp gently until dry."
     }
   ]
 }
