@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Airbrushing Vallejo Model Air vs Model Color \u2014 Thinning Ratios",
-      "text": "Vallejo Model Air is thinner than Model Color and doesn't require thinning for airbrushing. Spray at 1.5-2 bar pressure. For Model Color, mix at a 1:1 ratio with Vallejo Airbrush Thinner for a baseline consistency. Add 2-3 drops of Vallejo Flow Improver per 10 drops of thinned paint to prevent tip dry on fine nozzle setups (0.2mm needle). Spray at 1.0-1.5 bar pressure."
+      "title": "Aligning Trumpeter Wing Parts with a Jig",
+      "text": "For Trumpeter kits, create a jig for wing alignment using a scrap piece of plastic or wood. Position the wing halves against the jig, then glue with Tamiya Extra Thin Cement. Immediately check for alignment and adjust if necessary. Let cure for 30 minutes, then remove the jig. Use tweezers to clean up any excess cement."
     },
     {
-      "title": "Base Coat Technique with Alclad II",
-      "text": "Alclad II requires a flat, smooth surface for optimal adhesion. First, apply a light coat of Alclad II primer, then sand lightly with 2000 grit wet-n-dry paper. Apply 2-3 coats of Alclad II lacquer, allowing each coat to cure for 15 minutes between coats. Polish with a microfiber cloth for a smooth finish before painting."
+      "title": "Installing Eduard Photo-Etch Parts",
+      "text": "Before installing Eduard photo-etch parts, bend them using a GodHand nipper or a dedicated photo-etch bending tool. Apply a small amount of CA glue to the back of the part, let it tack, then attach it to the model. Press gently with tweezers, ensuring the part adheres properly. For small parts, use tweezers to apply the CA glue."
     },
     {
-      "title": "Camouflage Masking with Mr. Hobby Tape",
-      "text": "For complex camouflage schemes, use Mr. Hobby tape to mask off sections accurately. Apply tape along panel lines or edges, pressing down firmly to create a tight seal. Use the edge of a plastic card or tweezers to peel off the tape at a 45\u00b0 angle for clean, sharp edges. Paint each masked section separately."
+      "title": "Assembling Multi-Part Gun Barrels (AFV Club)",
+      "text": "With AFV Club's multi-part gun barrels, dry-fit parts first to ensure a proper fit. Use CA glue to attach each part, let it cure for 30 seconds, then apply a slight touch of Vallejo Airbrush Thinner to remove any excess glue. Once cured, test-fit the barrel in the mount. If necessary, use a needle file to adjust the fit."
     },
     {
-      "title": "Applying AK Interactive Washes \u2014 The 1:2 Ratio",
-      "text": "AK Interactive washes are highly pigmented and need thinning for control. Mix at a 1:2 ratio with AK Interactive Washes Thinner for a baseline consistency. Apply washes liberally with a soft brush, working from top to bottom and allowing excess to pool at the bottom. Wipe away excess with a damp cloth before the wash dries completely."
+      "title": "Working with Clear Prop Models Resin Conversion Kits",
+      "text": "With Clear Prop Models resin conversion kits, use a fine needle file to clean up any flash or molding lines. Test-fit parts before gluing with CA glue. For complex shapes, apply CA glue to one side of the part, let it tack, then attach it to the model using tweezers. Once attached, apply a small amount of Vallejo Plastic Putty to any gaps, let dry, and sand smooth."
     },
     {
-      "title": "Chipping with Sponge Technique \u2014 Eduard Chipping Sticks",
-      "text": "Eduard Chipping Sticks are great for creating random chips. Dip a damp sponge in the paint color of the base coat. Gently dab the sponge onto the model where you want chips to appear. For a more worn appearance, use a lighter color than the base coat. Blot the sponge on a paper towel between applications to control the amount of paint."
+      "title": "Strengthening Thin Parts with Brass Rod (AFV Club)",
+      "text": "For AFV Club's thin parts, strengthen them by inserting brass rod. Cut the brass rod to size with a precision cutter, then use a fine needle file to shape it to match the part's profile. Apply a small amount of CA glue to the rod, let it tack, then insert it into the part. Clamp in place until cured. Once cured, trim any excess brass with flush cutters."
     }
   ]
 }
