@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Fixing Silvered Decals After They Have Dried",
-      "text": "Silvered decals happen when air is trapped under the decal. To fix after drying: apply Mr. Mark Softer generously over the decal, wait 10 minutes, then press gently with a damp cotton swab from the center outward to force air bubbles out. Repeat twice more with fresh solution. If silvering persists, carefully slit the decal film with a fresh hobby knife blade in a crosshatch pattern, apply setting solution again, and press flat. Once fully settled, seal with a gloss coat. For stubborn cases, replace the decal and reapply with stronger solutions like Daco Strong."
+      "title": "Selecting Paint Type for Model Airbrushing",
+      "text": "For smooth, consistent coverage, use Vallejo Model Air acrylic paints in the airbrush. They're water-based, non-toxic, and designed for airbrushing. They flow well through all major brands of airbrushes like Iwata, Harder & Steenbeck, and Badger. Use Vallejo Airbrush Thinner at a 1:1 ratio for best results."
     },
     {
-      "title": "Removing Old Paint from Kit Parts Using Acetone",
-      "text": "To remove old paint from kit parts, use acetone (nail polish remover). Apply a few drops onto a cotton swab, gently rub the painted area in a circular motion. Be careful not to scrub too hard or the plastic may dissolve. After the paint starts to lift, wipe the part with a damp cloth to remove acetone residue. Allow it to dry completely before painting again."
+      "title": "Choosing Sandpaper Grits for Different Stages",
+      "text": "For initial sanding of injection marks and seams on plastic kits, use 240-320 grit sandpaper. For fine sanding after filing and gap filling, switch to 400-600 grit. Always sand parallel to panel lines to avoid rounding over edges. After painting, use 1000-1500 grit wet/dry sandpaper for wet sanding to remove imperfections."
     },
     {
-      "title": "Fixing Broken Photo-Etch Parts with Super Glue",
-      "text": "To fix broken photo-etch parts, use super glue (CA glue) like Mr. Hobby's Bond Multi-Purpose. Apply a small amount to the join, quickly align the parts, and hold them together for a few seconds. The bond is instant, but for extra strength, use clamps or tweezers. After the glue has fully cured, you can file, sand, or polish the join line smooth."
+      "title": "Filler for Plastic Model Gaps",
+      "text": "For small gaps, mix Vallejo Plastic Putty with Vallejo Thinner at a 2:1 ratio for easy application with a brush. For larger gaps, use Tamiya Putty applied with a spatula, then sand smooth after drying. Avoid using super glue plus baking soda as a gap filler due to its unpredictable expansion and contraction."
     },
     {
-      "title": "Recovering a Clogged Airbrush with Soap and Water",
-      "text": "To recover a clogged airbrush, first disassemble it according to the manufacturer's instructions. Fill the needle jar with warm water and a few drops of dish soap, shake gently to create suds, then immerse the nozzle and needle. Leave it to soak for 15-30 minutes. After soaking, scrub the needle with a toothbrush to remove any remaining paint particles, reassemble the airbrush, and test it with water to ensure it's unclogged before using paint again."
+      "title": "Photo-Etch vs Resin Detail Parts",
+      "text": "Choose photo-etch (PE) for delicate, intricate details like railings, ladders, and small panels. Brands like Eduard and ICM offer excellent PE detail sets. For bulkier, robust details like engine intakes, antennas, or exhausts, opt for resin parts from brands like Meng or Arma Hobby. PE requires careful bending with tweezers and specific bending tools, while resin needs careful handling due to its fragility."
     },
     {
-      "title": "Repairing Warped Parts with Hot Water and Weights",
-      "text": "To repair warped parts, place the part in a bowl of hot (not boiling) water for 5-10 minutes to soften the plastic. Gently bend the part back into shape using your fingers or tweezers. Once the part is in the desired shape, place it on a flat surface, weigh it down with heavy books or use clamps to hold it in place, and allow it to dry undisturbed overnight. Once dry, test the part for warping; if necessary, repeat the process."
+      "title": "Decal Setting Solutions",
+      "text": "For setting decals, use Microscale Solva-Clear liquid decal setting solution. Apply sparingly behind and in front of the decal with a fine brush. Allow decals to dry completely before handling. Alternatively, use Mr. Mark Softer, a water-based setting solution that's safer and easier to clean up. Avoid using water alone, as it can damage the decal's ink."
     }
   ]
 }
