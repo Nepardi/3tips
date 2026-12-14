@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Selecting Paint Type for Model Airbrushing",
-      "text": "For smooth, consistent coverage, use Vallejo Model Air acrylic paints in the airbrush. They're water-based, non-toxic, and designed for airbrushing. They flow well through all major brands of airbrushes like Iwata, Harder & Steenbeck, and Badger. Use Vallejo Airbrush Thinner at a 1:1 ratio for best results."
+      "title": "Scribing Panel Lines with RB Productions Tools",
+      "text": "For crisp panel lines, use RB Productions or Mad Mike tools specifically designed for scale model scribing. First, lightly score the panel lines with a ballpoint pen to serve as a guide. Then, carefully press the scribing tool against the line, applying minimal force. Work in short, controlled movements to prevent damage. Finish with a light sanding using fine grit sandpaper to remove any raised edges."
     },
     {
-      "title": "Choosing Sandpaper Grits for Different Stages",
-      "text": "For initial sanding of injection marks and seams on plastic kits, use 240-320 grit sandpaper. For fine sanding after filing and gap filling, switch to 400-600 grit. Always sand parallel to panel lines to avoid rounding over edges. After painting, use 1000-1500 grit wet/dry sandpaper for wet sanding to remove imperfections."
+      "title": "Photo-Etch Bending with Eduard Bending Jigs",
+      "text": "Eduard photo-etch bending jigs allow you to create complex shapes and curves without damaging the delicate material. Choose the appropriate jig for your desired curve, then place the photo-etch piece in the groove. Using tweezers, gently bend the piece into the jig while applying even pressure. Never force the bend \u2013 it should be gradual and controlled."
     },
     {
-      "title": "Filler for Plastic Model Gaps",
-      "text": "For small gaps, mix Vallejo Plastic Putty with Vallejo Thinner at a 2:1 ratio for easy application with a brush. For larger gaps, use Tamiya Putty applied with a spatula, then sand smooth after drying. Avoid using super glue plus baking soda as a gap filler due to its unpredictable expansion and contraction."
+      "title": "Airbrush Needle Cleaning with Iwata Airbrush Cleaner",
+      "text": "Maintain your Iwata airbrush needle's performance with regular cleaning using Iwata Airbrush Cleaner. After each use, disassemble the airbrush and soak the needle in cleaner for 15 minutes. Use a soft brush to gently scrub the needle, then rinse with water and dry thoroughly. This removes paint residue and prevents clogging."
     },
     {
-      "title": "Photo-Etch vs Resin Detail Parts",
-      "text": "Choose photo-etch (PE) for delicate, intricate details like railings, ladders, and small panels. Brands like Eduard and ICM offer excellent PE detail sets. For bulkier, robust details like engine intakes, antennas, or exhausts, opt for resin parts from brands like Meng or Arma Hobby. PE requires careful bending with tweezers and specific bending tools, while resin needs careful handling due to its fragility."
+      "title": "Masking with Tamiya and Kabuki Tapes",
+      "text": "For precise masking, use Tamiya Masking Tape for general masking and Kabuki U.S. Brand Masking Tape for delicate areas like canopy frames and small panels. Tamiya tape is easier to apply but leaves a slight adhesive residue, while Kabuki tape is low-tack and residue-free but more challenging to apply. Always test your chosen tape on scrap material first."
     },
     {
-      "title": "Decal Setting Solutions",
-      "text": "For setting decals, use Microscale Solva-Clear liquid decal setting solution. Apply sparingly behind and in front of the decal with a fine brush. Allow decals to dry completely before handling. Alternatively, use Mr. Mark Softer, a water-based setting solution that's safer and easier to clean up. Avoid using water alone, as it can damage the decal's ink."
+      "title": "Sanding Stick Progression with ICM Sanding Sticks",
+      "text": "ICM Sanding Sticks are an essential tool for smoothing plastic surfaces. Start with a coarse grit to remove heavy imperfections, then progress to medium and fine grits for a smooth finish. Wet sand gently in a circular motion, using a light touch to avoid over-sanding. Always sand perpendicular to panel lines to avoid damaging them."
     }
   ]
 }
