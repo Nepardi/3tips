@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Removing Old Paint from Plastic Kits",
-      "text": "To remove old paint from plastic kits, gently scrape off excess with a toothpick or scribing tool. For stubborn paint, apply Tamiya Extra Thin Cement, wait 10 seconds, then gently scrape again. For heavier paint, use a mixture of Isopropyl Alcohol and Acetone (70:30 ratio), apply with a cotton swab, wait 30 seconds, then wipe off with a damp cloth."
+      "title": "Selecting the Right Paint for Your Project",
+      "text": "For most scale models, Vallejo Model Air or Model Color acrylic paints are ideal due to their vibrant colors and excellent adhesion. However, if you prefer enamels, Tamiya Acrylic Enamels offer good coverage but may require thinning with Tamiya Acrylic Thinner. Lacquers like Alclad II are great for metallic finishes but are sensitive to humidity. Always follow the manufacturer's recommendations for thinning and application."
     },
     {
-      "title": "Fixing Broken Photo-Etch Parts",
-      "text": "To repair broken photo-etch parts, align the pieces precisely. Use CA (Cyanoacrylate) glue sparingly along the join, let it set for 30 seconds, then use tweezers to press parts together firmly for 30 seconds. Once set, clean off excess glue with Isopropyl Alcohol. For extra strength, apply a thin layer of Vallejo Airbrush Thinner along the join before gluing."
+      "title": "Choosing the Right Sandpaper Grits for Each Stage",
+      "text": "For plastic model kits, start with 120-grit sandpaper to remove mold seams and prepare surfaces. Switch to 220-grit for smoothing after filling and 320-grit for final sanding before painting. Wet-and-dry sandpaper from brands like Tamiya or Mir is recommended. For metal parts, use fine grits to avoid damaging the finish."
     },
     {
-      "title": "Recovering Clogged Airbrushes",
-      "text": "To unclog an airbrush, first disassemble it according to manufacturer's instructions (e.g., Iwata Eclipse). Soak the nozzle and needle in Acetone for 15 minutes. Use a soft toothbrush to gently scrub, then reassemble the airbrush. If still clogged, use a dental pick to clean the airbrush nozzle from the back. Always test your airbrush before use with water to ensure it's flowing smoothly."
+      "title": "Filling Gaps: Vallejo Plastic Putty vs Tamiya Putty",
+      "text": "Both Vallejo Plastic Putty and Tamiya Putty work well for filling gaps and scratches. Vallejo's product is a two-part epoxy that hardens quickly and sands smoothly, ideal for larger gaps. Tamiya Putty is easier to control for smaller repairs, but it takes longer to set. For instant filling, mix super glue with a pinch of baking soda (1:10 ratio), apply with a fine brush, and sand after 10 minutes."
     },
     {
-      "title": "Repairing Warped Plastic Parts",
-      "text": "To repair warped plastic parts, heat them gently with a hairdryer on low setting until they start to soften. Place the part on a flat surface and carefully press it flat using clamps or weights. Allow it to cool naturally. For thicker parts, use a heat gun set to low temperature. Monitor closely to prevent melting."
+      "title": "Photo-Etch vs Resin Detail Parts: Which to Choose",
+      "text": "Photo-etch parts from Eduard, ICM, or AFV Club offer high detail and thinness, perfect for replacing kit parts or adding extra details. They require careful cutting, bending, and gluing with CA glue. Resin parts from brands like MiniArt or Clear Prop Models offer complex shapes and details, but may require filling of mold seams and are more fragile."
     },
     {
-      "title": "Avoiding Frost from Rattle Cans",
-      "text": "To avoid frost from rattle cans, spray in a well-ventilated area, away from cold surfaces or direct sunlight. Hold the can upright and keep the nozzle 10-12 inches away from the surface. Apply light, even coats, allowing 5 minutes drying time between coats. For larger areas, use a brush with Vallejo Model Color paints instead."
+      "title": "Decal Setting Solutions: Micro Set/Sol vs Mr. Mark Softer",
+      "text": "Micro Set/Sol is a two-step solution for setting decals. Micro Set helps decals adhere and softens them for easier manipulation, while Micro Sol makes them disappear into the paint. For hard-to-set decals, try Mr. Mark Softer, which breaks down the decal film, allowing it to meld into the paint surface. Apply sparingly with a fine brush and let sit for 10-20 seconds before rinsing with water."
     }
   ]
 }
