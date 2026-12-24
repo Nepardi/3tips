@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Selecting the Right Paint for Your Project",
-      "text": "For most scale models, Vallejo Model Air or Model Color acrylic paints are ideal due to their vibrant colors and excellent adhesion. However, if you prefer enamels, Tamiya Acrylic Enamels offer good coverage but may require thinning with Tamiya Acrylic Thinner. Lacquers like Alclad II are great for metallic finishes but are sensitive to humidity. Always follow the manufacturer's recommendations for thinning and application."
+      "title": "The Two-Cut Method with GodHand Ultimate Nippers",
+      "text": "GodHand Ultimate Nippers have razor-sharp edges that leave almost no stress mark, but they are fragile and will chip if used on thick gates. Use the two-cut method: first cut the gate 2mm from the part with cheaper single-action nippers, then make the final flush cut with the GodHand. Never twist or pull the part off \u2014 always cut straight through. This works especially well on delicate Eduard photo-etch frets and Clear Prop Models canopy parts."
     },
     {
-      "title": "Choosing the Right Sandpaper Grits for Each Stage",
-      "text": "For plastic model kits, start with 120-grit sandpaper to remove mold seams and prepare surfaces. Switch to 220-grit for smoothing after filling and 320-grit for final sanding before painting. Wet-and-dry sandpaper from brands like Tamiya or Mir is recommended. For metal parts, use fine grits to avoid damaging the finish."
+      "title": "Scribing Panel Lines with RB Productions' Micromark Markers",
+      "text": "For fine panel lines, use RB Productions' Micromark Markers. Apply gentle pressure to avoid damaging the surface. Hold the marker at a consistent angle, around 45 degrees, and move at a steady pace. For deeper lines, use the 0.5mm or 0.8mm tip, and for finer lines, use the 0.3mm or 0.2mm tip. Practice on scrap plastic first to get the feel."
     },
     {
-      "title": "Filling Gaps: Vallejo Plastic Putty vs Tamiya Putty",
-      "text": "Both Vallejo Plastic Putty and Tamiya Putty work well for filling gaps and scratches. Vallejo's product is a two-part epoxy that hardens quickly and sands smoothly, ideal for larger gaps. Tamiya Putty is easier to control for smaller repairs, but it takes longer to set. For instant filling, mix super glue with a pinch of baking soda (1:10 ratio), apply with a fine brush, and sand after 10 minutes."
+      "title": "Bending Photo-Etch with Eduard's Bending Jigs",
+      "text": "Eduard's photo-etch frets often come with bending jigs. To use them, carefully remove the jig from the fret, then place it on a flat surface. Position the photo-etch piece over the jig, bending it gently along the curve. Use tweezers to hold the piece in place while bending. For tight curves, use a small needle file to gently bend the photo-etch."
     },
     {
-      "title": "Photo-Etch vs Resin Detail Parts: Which to Choose",
-      "text": "Photo-etch parts from Eduard, ICM, or AFV Club offer high detail and thinness, perfect for replacing kit parts or adding extra details. They require careful cutting, bending, and gluing with CA glue. Resin parts from brands like MiniArt or Clear Prop Models offer complex shapes and details, but may require filling of mold seams and are more fragile."
+      "title": "Airbrush Needle Cleaning with Iwata's Airbrush Cleaner",
+      "text": "To clean your Iwata airbrush needle, first remove it from the airbrush. Soak it in Iwata Airbrush Cleaner for about 10 minutes to dissolve any dried paint. Use a soft brush to gently scrub the needle, then rinse it under warm water. Dry it thoroughly before reassembling the airbrush. This ensures optimal performance and prevents clogging."
     },
     {
-      "title": "Decal Setting Solutions: Micro Set/Sol vs Mr. Mark Softer",
-      "text": "Micro Set/Sol is a two-step solution for setting decals. Micro Set helps decals adhere and softens them for easier manipulation, while Micro Sol makes them disappear into the paint. For hard-to-set decals, try Mr. Mark Softer, which breaks down the decal film, allowing it to meld into the paint surface. Apply sparingly with a fine brush and let sit for 10-20 seconds before rinsing with water."
+      "title": "Masking with Tamiya Tape vs Kabuki Tape",
+      "text": "For complex masking, use Kabuki tape due to its repositionable adhesive. However, for simpler tasks, Tamiya tape is sufficient. To use Tamiya tape, cut it with a sharp blade or Tamiya's Precision Cutting Knife. Apply it slowly and firmly, using your thumb to press down on the tape to remove any air bubbles. For best results, apply tape before painting, allowing it to dry slightly first."
     }
   ]
 }
