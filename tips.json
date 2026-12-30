@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Proper Use of GodHand Nippers for Delicate Parts",
-      "text": "GodHand Ultimate Nippers are ideal for cutting delicate Eduard photo-etch parts and Clear Prop Models canopy frames due to their sharp blades. Hold the fret securely with your left hand, place the nipper blades close to the part, apply gentle pressure, and cut straight through. Avoid pinching the part \u2014 always cut from both sides."
+      "title": "Thinning Vallejo Model Air vs Model Color",
+      "text": "For Vallejo Model Air, mix paint at a 3:1 ratio with Vallejo Airbrush Thinner for optimal flow. For Model Color, start with a 1:1 ratio and adjust based on coverage. Add 3 drops of Vallejo Flow Improver per 10 drops of thinned paint to prevent tip dry. Spray at 1.2-1.8 bar pressure for Model Air and 1.0-1.5 bar for Model Color."
     },
     {
-      "title": "Scribing Panel Lines with RB Productions Tools",
-      "text": "For crisp panel lines, use RB Productions' scribing tools on plastic kits. First, lightly score the lines with a blade, then deepen the lines with the blade. Always hold the tool at a 45-degree angle to the surface and apply even pressure. For narrow lines, use the blade with a light touch."
+      "title": "Base Coating with Alclad II",
+      "text": "Apply Alclad II primer using a Badger 215 airbrush at 20 psi. Allow each coat to dry for 10-15 minutes before applying subsequent coats. For optimal coverage, apply 4-5 thin coats. Lightly sand between coats with 2000 grit wet-n-dry sandpaper to minimize orange peel."
     },
     {
-      "title": "Bending Photo-Etch with Eduard Bending Jigs",
-      "text": "Eduard's photo-etch bending jigs help create accurate, consistent shapes. Place the jig on a flat surface, position the photo-etch part over the jig's edge, and use tweezers to bend the part over the edge. For tight curves, use the small radius jig. For wider curves, use the large radius jig."
+      "title": "Camouflage Masking with Eduard",
+      "text": "Use Eduard's Eduard Masks for precise camouflage patterns. Apply the masks with soapy water or Eduard Mask Softener. Paint the first color, allow it to dry, then carefully remove the masks. Apply the next color, allowing it to dry before removing masks. Use a toothpick to lift edges if needed."
     },
     {
-      "title": "Airbrush Needle Cleaning with Iwata's Cleaning Solution",
-      "text": "Clean your Iwata airbrush needle regularly for optimal performance. Soak the needle in Iwata's Airbrush Cleaning Solution for 10-15 minutes, then scrub it gently with a soft brush. Rinse with distilled water, dry thoroughly, and re-insert the needle. This removes paint residue and maintains the needle's sharpness."
+      "title": "Applying AK Interactive Washes",
+      "text": "Mix AK Interactive Washes with AK Interactive Washing Medium at a 1:1 ratio for optimal flow and control. Apply washes with a fine-tipped brush (e.g., Winsor & Newton Series 7), working them into recesses and allowing them to pool in low spots. Remove excess with a damp Q-tip before drying."
     },
     {
-      "title": "Masking with Tamiya Tape vs. Kabuki Tape",
-      "text": "Tamiya Masking Tape is great for straight edges, while Kabuki Tape excels at curves due to its malleability. For complex shapes, use both tapes together \u2014 apply Tamiya tape first for straight lines, then use Kabuki tape to follow curves and create a smooth transition. Press gently to avoid paint bleeding."
+      "title": "Streaking with Oils \u2014 The 'Wet-on-Wet' Technique",
+      "text": "Use Mr. Hobby Weathering Master oils for streaking effects. Apply a thin layer of oil along the desired streaking direction while the model's paint is still wet. Gently wipe off excess oil with a lint-free cloth. Allow to dry completely before handling. Blend streaks with a cotton swab dipped in mineral spirits for a softer effect."
     }
   ]
 }
