@@ -1,24 +1,24 @@
 {
   "tips": [
     {
-      "title": "Removing Old Paint from Plastic Kit Parts",
-      "text": "To remove old paint from plastic kit parts, first test a small, hidden area with a razor blade or hobby knife to ensure the paint doesn't damage the plastic. Lightly score the paint surface, then use Tamiya Extra Thin Cement along the scored lines to soften the paint. Let it soak for 10-15 minutes, then gently scrape off the softened paint with a toothpick or needle tool. For stubborn areas, use a soft bristle brush and warm water to lift the paint."
+      "title": "Selecting the Right Paint Type",
+      "text": "For scale models, choose between acrylic, enamel, and lacquer paints based on your needs. Acrylics like Vallejo Air or Tamiya Acrylics offer vibrant colors, easy cleanup with water, and quick drying times. Enamels like AMMO by Mig Jimenez or Humbrol provide strong adhesion, but take longer to dry and require solvents like Vallejo Airbrush Thinner for cleanup. Lacquers like Tamiya Spray Lacquer offer excellent gloss and durability, but require a spray booth and proper ventilation."
     },
     {
-      "title": "Fixing Broken Photo-Etch Parts",
-      "text": "Broken photo-etch parts can be repaired using CA (Cyanoacrylate) glue. Apply a small amount of CA glue to the broken edge using a toothpick or needle tool, then carefully align the parts and hold them together for 15-20 seconds until the glue sets. Once set, gently wipe away any excess glue with a damp cotton swab. For better alignment, consider using a vice or clamp to hold the parts in place while gluing."
+      "title": "Choosing the Right Sandpaper Grits",
+      "text": "Use progressively finer grits of sandpaper for different stages of your build. Start with 120-150 grit for filling and smoothing putty, then progress to 220-280 grit for removing sanding marks and preparing surfaces for paint. Finally, use 400-600 grit for removing dust and preparing for decals or weathering. Always wet sand with water or appropriate lubricants to prevent clogging."
     },
     {
-      "title": "Recovering a Clogged Airbrush",
-      "text": "To recover a clogged airbrush, first disassemble it according to the manufacturer's instructions. Soak the nozzle, needle, and other removable parts in Vallejo Airbrush Thinner for 10-15 minutes to help dissolve the dried paint. Gently scrub the parts with a soft toothbrush, then reassemble the airbrush and test it with water or thinner to ensure it's functioning correctly. If the airbrush is still clogged, repeat the process or consult the manufacturer's troubleshooting guide."
+      "title": "Filling Gaps with Vallejo Plastic Putty",
+      "text": "For filling gaps between parts or correcting mistakes, use Vallejo Plastic Putty. Mix equal parts putty and Vallejo Airbrush Thinner until you achieve a spreadable consistency. Apply with a palette knife or fine brush, smoothing the surface immediately with a wet finger or Q-tip. Let dry for 24 hours, then gently sand with 120-150 grit paper before applying primer."
     },
     {
-      "title": "Repairing Warped Plastic Parts",
-      "text": "To repair warped plastic parts, gently heat the warped area with a hairdryer on low heat or use a heat gun on a low setting, being careful not to melt the plastic. Once the plastic is softened, use tweezers or your fingers to gently bend the part back into shape. Hold the part in place until it cools and sets. For large or complex warps, consider using a heated vise to maintain the desired shape while cooling."
+      "title": "Photo-Etch vs Resin Detail Parts",
+      "text": "Choose between photo-etch (PE) and resin detail parts based on your needs. PE parts from Eduard or ICM offer thin, delicate details that enhance realism but require careful cutting, bending, and adhering. Resin parts like those from Clear Prop Models or Arma Hobby offer stronger, thicker details that are easier to handle but may require additional clean-up. Consider your skills, the complexity of the parts, and your patience when selecting between PE and resin."
     },
     {
-      "title": "Fixing Paint Reactions/Bubbling",
-      "text": "Paint reactions or bubbling can be caused by humidity, temperature changes, or incompatible paints. To fix, first identify the cause and address it (e.g., allow paint to acclimate to room temperature, avoid painting in high humidity). Then, carefully sand the affected area with fine grit sandpaper, being careful not to remove too much paint. Clean the area with Vallejo Airbrush Cleaner, then apply a thin layer of Vallejo Gloss Varnish to seal the surface. Once dry, apply a thin layer of Vallejo Model Color paint, allowing it to dry completely before applying additional coats."
+      "title": "Decal Setting Solutions",
+      "text": "For applying and setting decals, use Micro Set and Micro Sol from Microscale. Micro Set acts as a wetting agent, helping decals slide into place without wrinkles or folds. Micro Sol acts as a decal solvent, helping decals sink into panel lines and adhere better. Apply Micro Set first, let the decal soak for 15-30 seconds, then apply Micro Sol and let it soak for another 15-30 seconds. Blot gently with a paper towel before allowing the decals to dry completely."
     }
   ]
 }
